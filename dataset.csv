@@ -1,0 +1,83 @@
+symptoms,disease
+fever and cough,common_cold
+runny nose and sore throat,common_cold
+sneezing with mild fever,common_cold
+blocked nose and watery eyes,common_cold
+cough and throat pain,common_cold
+high fever and body ache,flu
+fever with headache and fatigue,flu
+cough with body pain,flu
+chills and high temperature,flu
+weakness with cough and fever,flu
+headache with nausea,migraine
+severe headache and vomiting,migraine
+pain on one side of head,migraine
+sensitivity to light and headache,migraine
+throbbing headache with dizziness,migraine
+burning stomach pain,gastritis
+stomach pain with nausea,gastritis
+indigestion and stomach discomfort,gastritis
+abdominal pain after spicy food,gastritis
+stomach burning and bloating,gastritis
+vomiting and loose motion,food_poisoning
+diarrhea with stomach pain,food_poisoning
+loose stools and nausea,food_poisoning
+food infection with stomach ache,food_poisoning
+watery diarrhea and vomiting,food_poisoning
+joint pain and swelling,arthritis
+knee pain with stiffness,arthritis
+joint inflammation and fatigue,arthritis
+pain in knees while walking,arthritis
+body ache and knee stiffness,arthritis
+back pain with fatigue,back_pain
+lower back pain,back_pain
+spinal pain and weakness,back_pain
+chronic back pain,back_pain
+back stiffness and body ache,back_pain
+dizziness and fatigue,dehydration
+dry mouth and weakness,dehydration
+thirst and lightheadedness,dehydration
+loose motions with dehydration,dehydration
+tiredness and low fluids,dehydration
+frequent urination and thirst,diabetes
+fatigue and high blood sugar,diabetes
+excessive thirst and weight loss,diabetes
+blurred vision with frequent urination,diabetes
+weakness and increased hunger,diabetes
+headache and chest pain,hypertension
+high blood pressure with fatigue,hypertension
+dizziness and headache,hypertension
+shortness of breath with chest pain,hypertension
+tiredness and high bp,hypertension
+burning chest pain,acidity
+stomach acidity and nausea,acidity
+heartburn after meals,acidity
+vomiting due to acid reflux,acidity
+abdominal discomfort after food,acidity
+eye pain and strain,eye_pain
+burning eyes after screen use,eye_pain
+redness and watery eyes,eye_pain
+eye discomfort with headache,eye_pain
+itchy and painful eyes,eye_pain
+chest pain and shortness of breath,heart_disease
+pressure in chest while walking,heart_disease
+chest tightness and dizziness,heart_disease
+pain in chest after exercise,heart_disease
+heaviness in chest with fatigue,heart_disease
+unexplained weight loss,cancer
+persistent cough and weight loss,cancer
+lump in body with fatigue,cancer
+chronic pain and night sweats,cancer
+loss of appetite and weakness,cancer
+leg pain while walking,leg_pain
+swelling and pain in leg,leg_pain
+muscle cramp in leg,leg_pain
+leg stiffness and weakness,leg_pain
+pain in thigh and calf,leg_pain
+leg joint pain,leg_pain
+neck pain with stiffness,neck_pain
+neck strain after work,neck_pain
+neck discomfort and headache,neck_pain
+pain in back of neck,neck_pain
+shoulder and neck pain,neck_pain
+neck stiffness after sleeping,neck_pain
